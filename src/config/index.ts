@@ -220,12 +220,12 @@ export const SITE_CONTENT: SiteContent = {
   skills: [
     {
       category: "Technical",
-      tools: "Programming Languages: Python, Java, HTML, MATLAB, C\nSoftware: VS Code\nComputer-Aided Design (CAD) Software: SolidWorks, Proteus, Autodesk Fusion 360, KiCad, Wokwi\nPrototyping: 3D Printing, Laser Cutting\nHardware: Arduino (UNO), ESP32, STM32FO91RC, Artix-7 Basys 3, Raspberry Pi",
+      tools: "Programming Languages and Software: Python, Java, HTML, MATLAB, C, VS Code\nHardware Simulation Software: AMD Vivado, Logisim Evolution, Icarus Verilog\nComputer-Aided Design (CAD) Software: SolidWorks, Proteus, Autodesk Fusion 360, KiCad, Wokwi\nPrototyping: 3D Printing, Laser Cutting\nHardware Platforms: Arduino (UNO), ESP32, STM32FO91RC, Artix-7 Basys 3, Raspberry Pi, ATmega328P",
       proficiency: "Intermediate"
     },
     {
       category: "Design & Creative",
-      tools: "Graphic Design & Video Editing: Canva, CapCut\nUI/UX & Web Tools: Wix, Wordpress, Vercel, Canva, Netlify, v0\nCreative Writing: Freelance writing, Content development",
+      tools: "Graphic Design & Video Editing: Canva, CapCut, TikTok\nUI/UX & Web Tools: Wix, Wordpress, Vercel, Canva, Netlify, v0\nCreative Writing: Substack, Medium",
       proficiency: "Intermediate"
     },
     {
