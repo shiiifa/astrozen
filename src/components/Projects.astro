@@ -12,6 +12,44 @@ const { projects } = Astro.props;
 
 <Section text="projects and research" href="projects">
   <div class="space-y-12">
+    <div class="relative left-1/2 w-screen max-w-7xl -translate-x-1/2 px-4">
+      <div class="mb-6 text-center">
+        <h3 class="text-primary text-xl font-bold opacity-80">capstone</h3>
+      </div>
+      <a
+        href="/projects/snnjotter"
+        class="group fade-in-tile flex w-full items-center gap-4 overflow-hidden rounded-2xl border border-white/10 bg-white/[0.035] p-3 transition-all duration-300 hover:-translate-y-1 hover:border-primary/35 hover:bg-white/[0.055] hover:shadow-xl hover:shadow-primary/10 sm:gap-6 sm:p-4"
+      >
+        <div class="relative aspect-video w-[36%] min-w-[7.5rem] max-w-sm shrink-0 overflow-hidden rounded-xl bg-background">
+          <video
+            class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+            data-capstone-video
+            autoplay
+            muted
+            loop
+            playsinline
+            webkit-playsinline
+            preload="metadata"
+            aria-hidden="true"
+            tabindex="-1"
+          >
+            <source src="/snnjotter-banner.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="flex min-w-0 flex-1 flex-col justify-center gap-2">
+          <h3 class="font-serif text-xl font-semibold text-primary transition-colors group-hover:text-white sm:text-2xl">SNNJotter</h3>
+          <p class="text-xs leading-relaxed text-neutral transition-colors group-hover:text-white/80 sm:text-sm">
+            A friendly guide to real-time spiking neural networks.
+          </p>
+        </div>
+        <span class="mr-1 hidden shrink-0 text-primary transition-transform duration-300 group-hover:translate-x-1 sm:block" aria-hidden="true">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path d="M5 12h14m-7-7 7 7-7 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" />
+          </svg>
+        </span>
+      </a>
+    </div>
+
     {/* Academic Projects Section */}
       <div class="relative left-1/2 w-screen max-w-7xl -translate-x-1/2">
        {/* Academic Subtitle */}
@@ -154,6 +192,30 @@ const { projects } = Astro.props;
 
 <script>
   document.addEventListener('DOMContentLoaded', () => {
+    const capstoneVideo = document.querySelector<HTMLVideoElement>("[data-capstone-video]");
+
+    if (capstoneVideo) {
+      capstoneVideo.muted = true;
+      capstoneVideo.defaultMuted = true;
+      capstoneVideo.playsInline = true;
+      capstoneVideo.loop = true;
+      capstoneVideo.setAttribute("muted", "");
+      capstoneVideo.setAttribute("playsinline", "");
+      capstoneVideo.setAttribute("webkit-playsinline", "");
+
+      const startCapstoneVideo = () => {
+        if (document.visibilityState === "visible" && capstoneVideo.paused) {
+          void capstoneVideo.play().catch(() => {});
+        }
+      };
+
+      capstoneVideo.addEventListener("loadeddata", startCapstoneVideo);
+      capstoneVideo.addEventListener("canplay", startCapstoneVideo);
+      window.addEventListener("pageshow", startCapstoneVideo);
+      document.addEventListener("visibilitychange", startCapstoneVideo);
+      startCapstoneVideo();
+    }
+
     const container = document.getElementById('projectsContainer');
 
     if (!container) return;
