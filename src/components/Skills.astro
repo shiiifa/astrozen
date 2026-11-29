@@ -62,20 +62,21 @@ const { skills } = Astro.props;
 
   .skill-orbit__trigger {
     display: grid;
-    width: clamp(5.25rem, 22vw, 9rem);
+    width: clamp(5rem, 17vw, 7.5rem);
     aspect-ratio: 1;
     place-items: center;
-    padding: 0.65rem;
+    padding: 0.3rem;
     border: 1px solid var(--color-white);
     border-radius: 9999px;
     background: transparent;
     color: var(--color-primary);
     cursor: pointer;
     font-family: var(--font-serif);
-    font-size: clamp(0.75rem, 2.5vw, 1.125rem);
+    font-size: clamp(0.75rem, 2.2vw, 1rem);
     font-weight: 700;
     line-height: 1.25;
     text-align: center;
+    text-wrap: balance;
     transition: border-color 220ms ease, box-shadow 220ms ease, transform 220ms ease;
   }
 
