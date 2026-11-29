@@ -75,6 +75,12 @@ export const SITE_CONTENT: SiteContent = {
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/WhatsApp%20Image%202026-11-09%20at%2017.31.55-0szuw58iuGvu6FlfEWxfE65QBP9fM8.jpeg",
     },
     {
+      name: "Coin-Operated Washing Machine Digital Control System",
+      summary: "A coin-operated washer controller runs timed wash, rinse, and spin cycles with payment and display feedback.",
+      linkPreview: "/projects/coin-operated-washing-machine",
+      image: "/dsdproject2.png",
+    },
+    {
       name: "Heart Rate Monitor Using Active Bandpass Filtering",
       summary: "A PPG-based monitor filters optical pulse signals and displays real-time heart rate on an LCD.",
       linkPreview: "/projects/heart-rate-monitor",
@@ -87,12 +93,6 @@ export const SITE_CONTENT: SiteContent = {
       linkPreview: "/projects/behaviour-aware-access-controller",
       linkSource: "https://github.com/shiiifa/Behaviour-Aware-Access-Controller",
       image: "/behavior-aware-access.png",
-    },
-    {
-      name: "Coin-Operated Washing Machine Digital Control System",
-      summary: "A coin-operated washer controller runs timed wash, rinse, and spin cycles with payment and display feedback.",
-      linkPreview: "/projects/coin-operated-washing-machine",
-      image: "/dsdproject2.png",
     },
     {
       name: "Deepfake Audio Detection",
