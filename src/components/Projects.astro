@@ -12,7 +12,7 @@ const { projects } = Astro.props;
 
 <Section text="projects and research" href="projects">
   <div class="space-y-12">
-    <div class="relative left-1/2 w-screen max-w-7xl -translate-x-1/2 px-4">
+    <div class="relative left-1/2 w-[calc(100vw_-_3rem)] max-w-6xl -translate-x-1/2">
       <div class="mb-6 text-center">
         <h3 class="text-primary text-xl font-bold opacity-80">capstone</h3>
       </div>
@@ -20,7 +20,7 @@ const { projects } = Astro.props;
         href="/projects/snnjotter"
         class="group fade-in-tile flex w-full items-center gap-4 overflow-hidden rounded-2xl border border-white/10 bg-white/[0.035] p-3 transition-all duration-300 hover:-translate-y-1 hover:border-primary/35 hover:bg-white/[0.055] hover:shadow-xl hover:shadow-primary/10 sm:gap-5"
       >
-        <div class="relative aspect-video w-[30%] min-w-[7.5rem] max-w-xs shrink-0 overflow-hidden rounded-xl bg-background">
+        <div class="relative aspect-video w-[30%] min-w-[7.5rem] max-w-[17rem] shrink-0 overflow-hidden rounded-xl bg-background">
           <video
             class="h-full w-full object-contain"
             data-capstone-video
@@ -39,7 +39,7 @@ const { projects } = Astro.props;
         <div class="flex min-w-0 flex-1 flex-col justify-center gap-2">
           <h3 class="font-serif text-lg font-semibold text-primary transition-colors group-hover:text-white sm:text-xl">SNNJotter</h3>
           <p class="text-xs leading-relaxed text-neutral transition-colors group-hover:text-white/80 sm:text-sm">
-            A friendly guide to real-time spiking neural networks.
+            Friendly notebook for my capstone: FPGA-Accelerated Spiking Neural Networks for Real-Time Biomedical Signal Inference.
           </p>
         </div>
         <span class="mr-1 hidden shrink-0 text-primary transition-transform duration-300 group-hover:translate-x-1 sm:block" aria-hidden="true">
