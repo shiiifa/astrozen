@@ -225,7 +225,7 @@ export const SITE_CONTENT: SiteContent = {
     },
     {
       category: "Design & Creative",
-      tools: "Graphic Design & Video Editing: Canva, CapCut, TikTok\nUI/UX & Web Tools: Wix, Wordpress, Vercel, Canva, Netlify, v0\nCreative Writing: Substack, Medium",
+      tools: "Graphic Design & Video Editing: Canva, CapCut, TikTok\nUI/UX & Web Tools: Wix, Wordpress, Figma, Vercel, Canva, Netlify, v0\nCreative Writing: Substack, Medium",
       proficiency: "Intermediate"
     },
     {
